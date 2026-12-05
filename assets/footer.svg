@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="70" viewBox="0 0 1000 70">
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#1F1926" stroke-width="1"/>
+  </pattern>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, 'DejaVu Sans', sans-serif; }
+    
+  </style>
+  
+</defs>
+<rect width="1000" height="70" rx="14" fill="#0E0C12"/>
+<rect width="1000" height="70" rx="14" fill="url(#grid)" opacity=".55"/>
+<rect x=".5" y=".5" width="999" height="69" rx="13.5" fill="none" stroke="#3B1F35"/>
+
+<text x="28" y="42" class="mono" font-size="13" fill="#E3A52B">$ <tspan fill="#8A93A0">exit</tspan></text>
+<text x="500" y="42" text-anchor="middle" class="mono" font-size="13" fill="#8A93A0">reliability first · automate the rest</text>
+<text x="972" y="42" text-anchor="end" class="mono" font-size="12" fill="#5B6270">github.com/rachitjha20</text>
+</svg>
